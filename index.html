@@ -1,0 +1,1648 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="alabaster">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>CASTING NOVA 1000 (CNV-1000) — Editorial Model &amp; Actress Lookbook Platform</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,400;1,600&family=Inter:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet" />
+  <style>
+    /* ==========================================================================
+       1. FIVE-THEME CSS VARIABLE ARCHITECTURE
+       ========================================================================== */
+    :root,
+    [data-theme="alabaster"] {
+      --bg-primary: #FAF9F6;
+      --bg-secondary: #F2EFE9;
+      --bg-card: #FFFFFF;
+      --bg-elevated: #FFFFFF;
+      --text-primary: #111111;
+      --text-secondary: #525252;
+      --text-muted: #8A857C;
+      --accent: #B89352;
+      --accent-hover: #9C793B;
+      --accent-contrast: #FFFFFF;
+      --border: #E5E0D8;
+      --badge-bg: #F3EDE2;
+      --shadow: 0 12px 32px -8px rgba(17, 17, 17, 0.08);
+    }
+
+    [data-theme="noir"] {
+      --bg-primary: #09090B;
+      --bg-secondary: #121215;
+      --bg-card: #16161A;
+      --bg-elevated: #1E1E24;
+      --text-primary: #F4F4F6;
+      --text-secondary: #A1A1AA;
+      --text-muted: #71717A;
+      --accent: #E4E4E7;
+      --accent-hover: #FFFFFF;
+      --accent-contrast: #09090B;
+      --border: #27272A;
+      --badge-bg: #222226;
+      --shadow: 0 16px 40px -10px rgba(0, 0, 0, 0.65);
+    }
+
+    [data-theme="velvet"] {
+      --bg-primary: #1A060A;
+      --bg-secondary: #260A10;
+      --bg-card: #2E0D14;
+      --bg-elevated: #3A111A;
+      --text-primary: #FDF6EC;
+      --text-secondary: #D8BFC4;
+      --text-muted: #9E7B82;
+      --accent: #D4AF37;
+      --accent-hover: #E5C158;
+      --accent-contrast: #1A060A;
+      --border: #4A1823;
+      --badge-bg: #3D121C;
+      --shadow: 0 16px 40px -10px rgba(10, 2, 4, 0.7);
+    }
+
+    [data-theme="studio"] {
+      --bg-primary: #ECEFF3;
+      --bg-secondary: #E2E6EC;
+      --bg-card: #F8FAFC;
+      --bg-elevated: #FFFFFF;
+      --text-primary: #0F172A;
+      --text-secondary: #475569;
+      --text-muted: #64748B;
+      --accent: #0284C7;
+      --accent-hover: #0369A1;
+      --accent-contrast: #FFFFFF;
+      --border: #CBD5E1;
+      --badge-bg: #E0F2FE;
+      --shadow: 0 12px 30px -8px rgba(15, 23, 42, 0.09);
+    }
+
+    [data-theme="golden"] {
+      --bg-primary: #F5EBE0;
+      --bg-secondary: #EADBC8;
+      --bg-card: #FCF7F0;
+      --bg-elevated: #FFFDF9;
+      --text-primary: #2C1E16;
+      --text-secondary: #5C4332;
+      --text-muted: #8C6D56;
+      --accent: #C86D2D;
+      --accent-hover: #A8551E;
+      --accent-contrast: #FFFFFF;
+      --border: #DECBB7;
+      --badge-bg: #F3DEC8;
+      --shadow: 0 12px 32px -8px rgba(44, 30, 22, 0.1);
+    }
+
+    * {
+      box-sizing: border-box;
+      transition: background-color 0.28s ease, border-color 0.28s ease, color 0.22s ease;
+    }
+
+    body {
+      font-family: 'Inter', sans-serif;
+      background-color: var(--bg-primary);
+      color: var(--text-primary);
+      overflow-x: hidden;
+    }
+
+    .font-editorial {
+      font-family: 'Cormorant Garamond', Georgia, serif;
+    }
+
+    .font-mono-code {
+      font-family: 'JetBrains Mono', monospace;
+    }
+
+    .theme-bg-primary { background-color: var(--bg-primary); }
+    .theme-bg-secondary { background-color: var(--bg-secondary); }
+    .theme-bg-card { background-color: var(--bg-card); }
+    .theme-bg-elevated { background-color: var(--bg-elevated); }
+    .theme-text-primary { color: var(--text-primary); }
+    .theme-text-secondary { color: var(--text-secondary); }
+    .theme-text-muted { color: var(--text-muted); }
+    .theme-border { border-color: var(--border); }
+    .theme-badge { background-color: var(--badge-bg); color: var(--text-primary); }
+    .theme-accent-bg { background-color: var(--accent); color: var(--accent-contrast); }
+    .theme-accent-bg:hover { background-color: var(--accent-hover); }
+    .theme-accent-text { color: var(--accent); }
+    .theme-accent-border { border-color: var(--accent); }
+    .theme-shadow { box-shadow: var(--shadow); }
+
+    /* Custom Scrollbar */
+    ::-webkit-scrollbar { width: 7px; height: 7px; }
+    ::-webkit-scrollbar-track { background: var(--bg-secondary); }
+    ::-webkit-scrollbar-thumb { background: var(--border); border-radius: 999px; }
+    ::-webkit-scrollbar-thumb:hover { background: var(--accent); }
+
+    /* Look Card Hover Zoom & Grade */
+    .look-card-img {
+      transition: transform 0.65s cubic-bezier(0.22, 1, 0.36, 1), filter 0.4s ease;
+    }
+    .look-card:hover .look-card-img {
+      transform: scale(1.05);
+    }
+
+    /* Equalizer Animation for Showreel Audio */
+    @keyframes eqPulse {
+      0%, 100% { height: 4px; }
+      50% { height: 18px; }
+    }
+    .eq-bar {
+      width: 3px;
+      background-color: var(--accent);
+      border-radius: 2px;
+      animation: eqPulse 0.8s ease-in-out infinite;
+    }
+    .eq-paused .eq-bar {
+      animation-play-state: paused;
+      height: 4px !important;
+    }
+
+    /* Film grain subtle overlay for editorial realism */
+    .editorial-grain {
+      background-image: radial-gradient(rgba(255,255,255,0.08) 1px, transparent 0);
+      background-size: 16px 16px;
+    }
+  </style>
+</head>
+<body class="min-h-screen antialiased selection:bg-amber-500/20">
+
+  <!-- ========================================================================
+       TOP STICKY NAVIGATION BAR & 5-THEME SWITCHER
+       ======================================================================== -->
+  <header class="sticky top-0 z-40 border-b theme-border theme-bg-primary/95 backdrop-blur-md">
+    <div class="max-w-[1440px] mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="flex flex-wrap items-center justify-between gap-3 py-3.5">
+
+        <!-- Custom Sleek SVG Brand Identity -->
+        <a href="#top" onclick="resetAllFilters(); return false;" class="flex items-center gap-3 group focus:outline-none">
+          <div class="relative flex items-center justify-center w-11 h-11 rounded-xl border theme-border theme-bg-card theme-shadow group-hover:scale-105 transition-transform">
+            <!-- Minimalist Camera Aperture / Spotlight Frame SVG -->
+            <svg class="w-7 h-7 theme-accent-text" viewBox="0 0 36 36" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+              <rect x="3" y="3" width="30" height="30" rx="7" stroke="currentColor" stroke-width="1.6" stroke-dasharray="4 2"/>
+              <circle cx="18" cy="18" r="9.5" stroke="currentColor" stroke-width="1.7"/>
+              <path d="M18 8.5L22.5 16.5M26.2 13.2L18 18M26.2 22.8L17.2 19.5M18 27.5L13.5 19.5M9.8 22.8L18 18M9.8 13.2L18.8 16.5" stroke="currentColor" stroke-width="1.35" stroke-linecap="round"/>
+              <circle cx="18" cy="18" r="2.2" fill="currentColor"/>
+            </svg>
+          </div>
+          <div class="flex flex-col">
+            <div class="flex items-center gap-2">
+              <span class="font-editorial text-xl sm:text-2xl font-bold tracking-wider uppercase leading-none">
+                CASTING NOVA
+              </span>
+              <span class="font-mono-code text-[10px] sm:text-xs font-semibold px-2 py-0.5 rounded-full theme-accent-bg tracking-widest">
+                CNV-1000
+              </span>
+            </div>
+            <span class="text-[11px] theme-text-muted tracking-[0.2em] uppercase mt-0.5">
+              AI Post-Production &amp; Talent Lookbook
+            </span>
+          </div>
+        </a>
+
+        <!-- 5-Theme Toggle Switcher -->
+        <div class="flex items-center gap-1.5 p-1.5 rounded-2xl border theme-border theme-bg-secondary overflow-x-auto max-w-full" role="group" aria-label="Editorial Theme Switcher">
+          <button onclick="setTheme('alabaster')" data-theme-btn="alabaster" class="theme-pill flex items-center gap-1.5 px-2.5 py-1.5 rounded-xl text-xs font-medium whitespace-nowrap cursor-pointer" title="Editorial Alabaster">
+            <span class="w-3 h-3 rounded-full bg-[#FAF9F6] border border-[#B89352]"></span>
+            <span class="hidden md:inline">Editorial Alabaster</span>
+          </button>
+          <button onclick="setTheme('noir')" data-theme-btn="noir" class="theme-pill flex items-center gap-1.5 px-2.5 py-1.5 rounded-xl text-xs font-medium whitespace-nowrap cursor-pointer" title="Cinema Noir">
+            <span class="w-3 h-3 rounded-full bg-[#09090B] border border-zinc-400"></span>
+            <span class="hidden md:inline">Cinema Noir</span>
+          </button>
+          <button onclick="setTheme('velvet')" data-theme-btn="velvet" class="theme-pill flex items-center gap-1.5 px-2.5 py-1.5 rounded-xl text-xs font-medium whitespace-nowrap cursor-pointer" title="Red Carpet Velvet">
+            <span class="w-3 h-3 rounded-full bg-[#4A0E1B] border border-[#D4AF37]"></span>
+            <span class="hidden md:inline">Red Carpet Velvet</span>
+          </button>
+          <button onclick="setTheme('studio')" data-theme-btn="studio" class="theme-pill flex items-center gap-1.5 px-2.5 py-1.5 rounded-xl text-xs font-medium whitespace-nowrap cursor-pointer" title="Studio Minimal">
+            <span class="w-3 h-3 rounded-full bg-[#E2E6EC] border border-[#0284C7]"></span>
+            <span class="hidden md:inline">Studio Minimal</span>
+          </button>
+          <button onclick="setTheme('golden')" data-theme-btn="golden" class="theme-pill flex items-center gap-1.5 px-2.5 py-1.5 rounded-xl text-xs font-medium whitespace-nowrap cursor-pointer" title="Golden Hour">
+            <span class="w-3 h-3 rounded-full bg-[#EADBC8] border border-[#C86D2D]"></span>
+            <span class="hidden md:inline">Golden Hour</span>
+          </button>
+        </div>
+
+        <!-- Right Action Controls: GitHub Repo Blueprint & Casting Shortlist -->
+        <div class="flex items-center gap-2.5">
+          <button onclick="openRepoModal()" class="flex items-center gap-2 px-3.5 py-2 rounded-xl border theme-border theme-bg-card hover:opacity-90 text-xs font-semibold cursor-pointer">
+            <svg class="w-4 h-4 theme-accent-text" fill="currentColor" viewBox="0 0 24 24"><path fill-rule="evenodd" clip-rule="evenodd" d="M12 2C6.477 2 2 6.484 2 12.017c0 4.425 2.865 8.18 6.839 9.504.5.092.682-.217.682-.483 0-.237-.008-.868-.013-1.703-2.782.605-3.369-1.343-3.369-1.343-.454-1.158-1.11-1.466-1.11-1.466-.908-.62.069-.608.069-.608 1.003.07 1.53 1.032 1.53 1.032.892 1.53 2.341 1.088 2.91.832.092-.647.35-1.088.636-1.338-2.22-.253-4.555-1.113-4.555-4.951 0-1.093.39-1.988 1.029-2.688-.103-.253-.446-1.272.098-2.65 0 0 .84-.27 2.75 1.026A9.564 9.564 0 0112 6.844c.85.004 1.705.115 2.504.337 1.909-1.296 2.747-1.027 2.747-1.027.546 1.379.202 2.398.1 2.651.64.7 1.028 1.595 1.028 2.688 0 3.848-2.339 4.695-4.566 4.943.359.309.678.92.678 1.855 0 1.338-.012 2.419-.012 2.747 0 .268.18.58.688.482A10.019 10.019 0 0022 12.017C22 6.484 17.522 2 12 2z"/></svg>
+            <span class="hidden sm:inline">GitHub &amp; Stack</span>
+          </button>
+
+          <button onclick="toggleShortlistDrawer(true)" class="relative flex items-center gap-2 px-4 py-2 rounded-xl theme-accent-bg text-xs font-semibold shadow-sm cursor-pointer">
+            <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M5 5a2 2 0 012-2h10a2 2 0 012 2v16l-7-3.5L5 21V5z"/>
+            </svg>
+            <span>Casting Shortlist</span>
+            <span id="shortlist-count" class="font-mono-code px-1.5 py-0.5 text-[11px] rounded-full bg-black/20">0</span>
+          </button>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <!-- ========================================================================
+       EDITORIAL HERO BANNER & LIVE CATALOG METRICS
+       ======================================================================== -->
+  <section id="top" class="border-b theme-border theme-bg-secondary/60">
+    <div class="max-w-[1440px] mx-auto px-4 sm:px-6 lg:px-8 py-8 sm:py-10">
+      <div class="flex flex-col lg:flex-row lg:items-end justify-between gap-6">
+        <div class="max-w-3xl">
+          <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full border theme-border theme-bg-card text-xs font-medium mb-3">
+            <span class="w-2 h-2 rounded-full bg-emerald-500 animate-pulse"></span>
+            <span class="font-mono-code">CATALOG RELEASE 2026 // 1,000 UNIQUE POST-PRODUCTION DEMO LOOKS</span>
+          </div>
+          <h1 class="font-editorial text-3xl sm:text-5xl lg:text-[52px] font-bold tracking-tight leading-[1.08]">
+            After-Work Cinema &amp; Couture <span class="italic font-normal theme-accent-text">Talent Lookbook</span>
+          </h1>
+          <p class="mt-3 text-sm sm:text-base theme-text-secondary max-w-2xl leading-relaxed">
+            Explore <strong>1,000 non-repetitive AI-enhanced editorial &amp; cinema screen-test looks</strong> (<span class="font-mono-code text-xs">CNV-0001</span> to <span class="font-mono-code text-xs">CNV-1000</span>). Inspect raw-to-graded color transformations, 5-angle Comp-Cards, runway showreels, and license talent campaigns.
+          </p>
+        </div>
+
+        <!-- Quick Stats Pill Grid -->
+        <div class="grid grid-cols-3 gap-3 sm:gap-4 shrink-0">
+          <div class="p-3.5 rounded-2xl border theme-border theme-bg-card theme-shadow">
+            <div class="font-mono-code text-xl sm:text-2xl font-bold theme-accent-text">1,000</div>
+            <div class="text-[11px] uppercase tracking-wider theme-text-muted mt-0.5">Distinct Looks</div>
+          </div>
+          <div class="p-3.5 rounded-2xl border theme-border theme-bg-card theme-shadow">
+            <div class="font-mono-code text-xl sm:text-2xl font-bold">5,000</div>
+            <div class="text-[11px] uppercase tracking-wider theme-text-muted mt-0.5">Studio Frames</div>
+          </div>
+          <div class="p-3.5 rounded-2xl border theme-border theme-bg-card theme-shadow">
+            <div class="font-mono-code text-xl sm:text-2xl font-bold">20</div>
+            <div class="text-[11px] uppercase tracking-wider theme-text-muted mt-0.5">Pages (50/pg)</div>
+          </div>
+        </div>
+      </div>
+
+      <!-- 6 Clickable Lookbook Category Tabs -->
+      <div class="mt-7 flex items-center gap-2 overflow-x-auto pb-2" id="category-tabs" role="tablist">
+        <!-- Populated dynamically via JS -->
+      </div>
+    </div>
+  </section>
+
+  <!-- ========================================================================
+       SEARCH & CASTING FILTER CONTROL BAR
+       ======================================================================== -->
+  <section class="sticky top-[68px] z-30 border-b theme-border theme-bg-primary/95 backdrop-blur-md">
+    <div class="max-w-[1440px] mx-auto px-4 sm:px-6 lg:px-8 py-3.5">
+      <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-12 gap-3 items-center">
+
+        <!-- Real-Time Search by CNV-ID, Talent Name, or Styling Concept -->
+        <div class="lg:col-span-4 relative">
+          <svg class="w-4 h-4 theme-text-muted absolute left-3.5 top-1/2 -translate-y-1/2" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M21 21l-4.35-4.35M17 11a6 6 0 11-12 0 6 6 0 0112 0z"/>
+          </svg>
+          <input
+            id="search-input"
+            type="text"
+            placeholder="Search Look ID (e.g. CNV-0042, CNV-0888), Talent, or Style..."
+            class="w-full pl-10 pr-8 py-2.5 rounded-xl border theme-border theme-bg-card text-xs sm:text-sm focus:outline-none focus:ring-2 focus:ring-amber-500/40"
+          />
+          <button id="clear-search-btn" onclick="clearSearch()" class="hidden absolute right-2.5 top-1/2 -translate-y-1/2 text-xs theme-text-muted hover:theme-text-primary px-1.5 py-0.5 cursor-pointer">✕</button>
+        </div>
+
+        <!-- Archetype Filter (All / Model / Actress) -->
+        <div class="lg:col-span-2">
+          <select id="filter-archetype" onchange="applyFilters()" class="w-full px-3 py-2.5 rounded-xl border theme-border theme-bg-card text-xs sm:text-sm focus:outline-none cursor-pointer">
+            <option value="ALL">Archetype: All Talent</option>
+            <option value="Model">Model (Editorial &amp; Runway)</option>
+            <option value="Actress">Actress (Cinema &amp; Screen-Test)</option>
+          </select>
+        </div>
+
+        <!-- Lighting & Mood Filter -->
+        <div class="lg:col-span-2">
+          <select id="filter-lighting" onchange="applyFilters()" class="w-full px-3 py-2.5 rounded-xl border theme-border theme-bg-card text-xs sm:text-sm focus:outline-none cursor-pointer">
+            <option value="ALL">Lighting: All Moods</option>
+            <option value="Studio Strobe">Studio Strobe</option>
+            <option value="Golden Hour">Golden Hour</option>
+            <option value="Neon Noir">Neon Noir</option>
+            <option value="Monochrome">Monochrome Silver</option>
+          </select>
+        </div>
+
+        <!-- Wardrobe Style Filter -->
+        <div class="lg:col-span-2">
+          <select id="filter-wardrobe" onchange="applyFilters()" class="w-full px-3 py-2.5 rounded-xl border theme-border theme-bg-card text-xs sm:text-sm focus:outline-none cursor-pointer">
+            <option value="ALL">Wardrobe: All Aesthetics</option>
+            <option value="Haute Couture Gown">Haute Couture Gown</option>
+            <option value="Avant-Garde Tailoring">Avant-Garde Tailoring</option>
+            <option value="Luxury Minimalist Silk">Luxury Minimalist Silk</option>
+            <option value="Cyberpunk Tech-Couture">Cyberpunk Tech-Couture</option>
+            <option value="Period Cinema Costume">Period Cinema Costume</option>
+            <option value="Off-Duty Street Leather">Off-Duty Street Leather</option>
+          </select>
+        </div>
+
+        <!-- Result Counter & Reset -->
+        <div class="lg:col-span-2 flex items-center justify-between lg:justify-end gap-2">
+          <span id="results-summary" class="font-mono-code text-xs theme-text-secondary">
+            Showing 1–50 of 1,000
+          </span>
+          <button onclick="resetAllFilters()" class="px-2.5 py-1.5 rounded-lg border theme-border theme-bg-secondary text-xs font-medium hover:opacity-80 cursor-pointer" title="Reset All Filters">
+            Reset
+          </button>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ========================================================================
+       MAIN 1,000-LOOK CATALOG GRID (50 LOOKS PER PAGE)
+       ======================================================================== -->
+  <main class="max-w-[1440px] mx-auto px-4 sm:px-6 lg:px-8 py-8">
+    <!-- Top Pagination Strip -->
+    <div class="flex flex-wrap items-center justify-between gap-4 mb-6">
+      <div class="flex items-center gap-2 text-xs theme-text-secondary">
+        <span class="px-2.5 py-1 rounded-lg theme-badge font-mono-code font-semibold" id="page-indicator-badge">PAGE 1 OF 20</span>
+        <span id="active-category-label">All 1,000 After-Work Demo Looks</span>
+      </div>
+      <div id="pagination-top" class="flex flex-wrap items-center gap-1.5"></div>
+    </div>
+
+    <!-- Responsive Lookbook Grid -->
+    <div id="looks-grid" class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 lg:grid-cols-4 xl:grid-cols-5 gap-5">
+      <!-- 50 Unique Look Cards Injected Here -->
+    </div>
+
+    <!-- Empty State -->
+    <div id="empty-state" class="hidden py-20 text-center rounded-3xl border theme-border theme-bg-card my-6">
+      <p class="font-editorial text-2xl font-semibold">No matching CNV looks found</p>
+      <p class="text-sm theme-text-secondary mt-1">Try clearing your search query or resetting the archetype and lighting filters.</p>
+      <button onclick="resetAllFilters()" class="mt-4 px-5 py-2.5 rounded-xl theme-accent-bg text-xs font-semibold cursor-pointer">
+        Restore All 1,000 Looks
+      </button>
+    </div>
+
+    <!-- Bottom Pagination Bar -->
+    <div class="mt-10 pt-6 border-t theme-border flex flex-col sm:flex-row items-center justify-between gap-4">
+      <div class="text-xs theme-text-secondary">
+        Displaying <strong id="bottom-range-text">CNV-0001 to CNV-0050</strong> • 50 looks per page
+      </div>
+      <div id="pagination-bottom" class="flex flex-wrap items-center justify-center gap-1.5"></div>
+    </div>
+  </main>
+
+  <!-- ========================================================================
+       FOOTER
+       ======================================================================== -->
+  <footer class="border-t theme-border theme-bg-secondary mt-12">
+    <div class="max-w-[1440px] mx-auto px-4 sm:px-6 lg:px-8 py-8 flex flex-col sm:flex-row items-center justify-between gap-4 text-xs theme-text-secondary">
+      <div class="flex items-center gap-2.5">
+        <span class="font-editorial text-lg font-bold theme-text-primary">CASTING NOVA 1000</span>
+        <span class="font-mono-code px-2 py-0.5 rounded theme-badge">CNV-1000</span>
+      </div>
+      <p>1,000 Algorithmic AI-Enhanced Editorial &amp; Cinema Screen-Test Looks • Built for Casting Directors &amp; Global Luxury Campaigns</p>
+    </div>
+  </footer>
+
+  <!-- ========================================================================
+       FULL-SCREEN INTERACTIVE LOOK DETAIL & CASTING COMP-CARD MODAL
+       ======================================================================== -->
+  <div id="look-modal" class="fixed inset-0 z-50 hidden bg-black/80 backdrop-blur-md overflow-y-auto p-3 sm:p-6">
+    <div class="max-w-6xl mx-auto rounded-3xl border theme-border theme-bg-card theme-shadow overflow-hidden my-2 sm:my-6">
+      <!-- Modal Top Header -->
+      <div class="flex flex-wrap items-center justify-between gap-3 px-5 py-4 border-b theme-border theme-bg-secondary">
+        <div class="flex items-center gap-3">
+          <span id="modal-look-id" class="font-mono-code text-xs sm:text-sm font-bold px-3 py-1 rounded-lg theme-accent-bg">CNV-0001</span>
+          <div>
+            <h2 id="modal-talent-name" class="font-editorial text-xl sm:text-2xl font-bold leading-none">Talent Name</h2>
+            <p id="modal-subtitle" class="text-xs theme-text-secondary mt-1">Archetype • Category</p>
+          </div>
+        </div>
+
+        <div class="flex items-center gap-2">
+          <!-- Prev / Next Look Quick Nav -->
+          <button onclick="navigateModalLook(-1)" class="px-3 py-1.5 rounded-xl border theme-border theme-bg-card text-xs font-medium hover:opacity-80 cursor-pointer" title="Previous Look">← Prev</button>
+          <button onclick="navigateModalLook(1)" class="px-3 py-1.5 rounded-xl border theme-border theme-bg-card text-xs font-medium hover:opacity-80 cursor-pointer" title="Next Look">Next →</button>
+          <button onclick="closeLookModal()" class="ml-1 w-9 h-9 rounded-xl border theme-border theme-bg-card flex items-center justify-center text-sm font-bold hover:opacity-80 cursor-pointer" aria-label="Close Modal">✕</button>
+        </div>
+      </div>
+
+      <!-- Modal Body Grid -->
+      <div class="grid grid-cols-1 lg:grid-cols-12">
+
+        <!-- Left Visual Showcase Stage (7 cols) -->
+        <div class="lg:col-span-7 p-4 sm:p-6 border-b lg:border-b-0 lg:border-r theme-border theme-bg-primary/50 flex flex-col">
+
+          <!-- View Mode Switcher: 5 Frames / Before-After Slider / Motion Showreel -->
+          <div class="flex flex-wrap items-center justify-between gap-2 mb-4">
+            <div class="inline-flex rounded-xl p-1 border theme-border theme-bg-secondary">
+              <button onclick="setModalStageMode('frames')" id="stage-btn-frames" class="px-3 py-1.5 rounded-lg text-xs font-semibold cursor-pointer">5 Studio Frames</button>
+              <button onclick="setModalStageMode('compare')" id="stage-btn-compare" class="px-3 py-1.5 rounded-lg text-xs font-semibold cursor-pointer">Before / After Slider</button>
+              <button onclick="setModalStageMode('showreel')" id="stage-btn-showreel" class="px-3 py-1.5 rounded-lg text-xs font-semibold cursor-pointer">Motion Showreel</button>
+            </div>
+
+            <button onclick="toggleImageZoom()" id="zoom-toggle-btn" class="px-3 py-1.5 rounded-xl border theme-border theme-bg-card text-xs font-medium cursor-pointer">
+              🔍 Toggle 1.4x Zoom
+            </button>
+          </div>
+
+          <!-- STAGE MODE 1: 5 Distinct High-Res Angles/Frames -->
+          <div id="stage-frames" class="space-y-3">
+            <div class="relative aspect-[4/5] max-h-[520px] w-full mx-auto rounded-2xl overflow-hidden border theme-border bg-black">
+              <img id="modal-main-img" src="" alt="Editorial Look Frame" class="w-full h-full object-cover transition-all duration-500" />
+              <div id="modal-grade-overlay" class="absolute inset-0 pointer-events-none mix-blend-overlay"></div>
+              <div class="absolute inset-0 editorial-grain pointer-events-none"></div>
+              <div class="absolute top-3 left-3 px-2.5 py-1 rounded-lg bg-black/65 text-white font-mono-code text-[11px] backdrop-blur-sm" id="modal-frame-badge">
+                FRAME 01 // HERO CLOSE-UP PORTRAIT
+              </div>
+              <div class="absolute bottom-3 right-3 px-2.5 py-1 rounded-lg bg-black/65 text-white font-mono-code text-[11px] backdrop-blur-sm" id="modal-lut-badge">
+                LUT: KODAK 2383 EDITORIAL
+              </div>
+            </div>
+
+            <!-- 5 Angle Thumbnails -->
+            <div class="grid grid-cols-5 gap-2" id="frame-thumbnails">
+              <!-- Populated via JS -->
+            </div>
+          </div>
+
+          <!-- STAGE MODE 2: Interactive Before vs. After Post-Production Split-Slider -->
+          <div id="stage-compare" class="hidden space-y-3">
+            <div class="relative aspect-[4/5] max-h-[520px] w-full mx-auto rounded-2xl overflow-hidden border theme-border select-none bg-black" id="compare-container">
+              <!-- AFTER Image (Full Layer) -->
+              <img id="compare-after-img" src="" alt="After Post-Production Grade" class="absolute inset-0 w-full h-full object-cover" />
+              <div id="compare-after-overlay" class="absolute inset-0 pointer-events-none mix-blend-overlay"></div>
+
+              <!-- BEFORE Image (Clipped Layer) -->
+              <div id="compare-before-wrapper" class="absolute inset-0 overflow-hidden" style="width: 50%;">
+                <img id="compare-before-img" src="" alt="Before Raw Studio Capture" class="w-full h-full object-cover" style="filter: saturate(0.68) contrast(0.84) brightness(1.04) sepia(0.08);" />
+              </div>
+
+              <!-- Vertical Divider Line & Handle -->
+              <div id="compare-divider" class="absolute top-0 bottom-0 w-0.5 bg-white shadow-[0_0_12px_rgba(0,0,0,0.8)] pointer-events-none" style="left: 50%;">
+                <div class="absolute top-1/2 -translate-x-1/2 -translate-y-1/2 w-9 h-9 rounded-full bg-white text-black font-bold text-xs flex items-center justify-center shadow-lg">
+                  ↔
+                </div>
+              </div>
+
+              <span class="absolute top-3 left-3 px-2.5 py-1 rounded-lg bg-black/70 text-white font-mono-code text-[11px]">RAW STUDIO TEST (BEFORE)</span>
+              <span class="absolute top-3 right-3 px-2.5 py-1 rounded-lg theme-accent-bg font-mono-code text-[11px] font-semibold">FINAL AI + COLOR GRADE (AFTER)</span>
+            </div>
+
+            <!-- Range Slider Control for Accessibility & Touch -->
+            <div class="flex items-center gap-3 px-2">
+              <span class="font-mono-code text-[11px] theme-text-muted">RAW</span>
+              <input id="compare-range" type="range" min="0" max="100" value="50" oninput="updateCompareSlider(this.value)" class="w-full accent-amber-500 cursor-pointer" />
+              <span class="font-mono-code text-[11px] theme-accent-text font-semibold">AFTER-WORK</span>
+            </div>
+          </div>
+
+          <!-- STAGE MODE 3: Auto-Playing Motion Showreel + Web Audio Ambient Soundtrack -->
+          <div id="stage-showreel" class="hidden space-y-3">
+            <div class="relative aspect-[4/5] max-h-[520px] w-full mx-auto rounded-2xl overflow-hidden border theme-border bg-black">
+              <video id="modal-showreel-video" class="w-full h-full object-cover" loop muted playsinline autoplay poster="">
+                <!-- Dynamic Pexels/Mixkit Fashion Video Sources with Image Fallback -->
+              </video>
+              <img id="showreel-fallback-img" src="" alt="Runway Showreel Motion Preview" class="hidden w-full h-full object-cover animate-pulse" />
+              <div class="absolute inset-0 bg-gradient-to-t from-black/80 via-transparent to-black/40 pointer-events-none"></div>
+
+              <!-- Cinema Timecode Overlay -->
+              <div class="absolute top-3 left-3 flex items-center gap-2 px-2.5 py-1 rounded-lg bg-black/70 text-white font-mono-code text-[11px]">
+                <span class="w-2 h-2 rounded-full bg-red-500 animate-ping"></span>
+                <span>24FPS ANAMORPHIC SHOWREEL</span>
+              </div>
+
+              <!-- Bottom Soundtrack Player Bar -->
+              <div class="absolute bottom-3 left-3 right-3 p-3 rounded-xl bg-black/80 backdrop-blur-md border border-white/15 text-white flex items-center justify-between gap-3">
+                <div class="flex items-center gap-3">
+                  <button onclick="toggleRunwayAudio()" id="audio-toggle-btn" class="px-3 py-1.5 rounded-lg theme-accent-bg text-xs font-semibold cursor-pointer">
+                    🔊 Play Runway Synth
+                  </button>
+                  <div id="audio-equalizer" class="eq-paused flex items-end gap-1 h-5">
+                    <span class="eq-bar" style="animation-delay: 0.0s"></span>
+                    <span class="eq-bar" style="animation-delay: 0.2s"></span>
+                    <span class="eq-bar" style="animation-delay: 0.4s"></span>
+                    <span class="eq-bar" style="animation-delay: 0.1s"></span>
+                    <span class="eq-bar" style="animation-delay: 0.3s"></span>
+                  </div>
+                </div>
+                <span class="font-mono-code text-[11px] text-white/75 hidden sm:inline">AMBIENT RUNWAY SCORE // 118 BPM</span>
+              </div>
+            </div>
+          </div>
+
+        </div>
+
+        <!-- Right Talent Comp-Card, AI Prompt Studio & Booking Panel (5 cols) -->
+        <div class="lg:col-span-5 p-5 sm:p-6 flex flex-col justify-between space-y-5">
+          <div class="space-y-5">
+            <!-- Styling Concept & Post-Production Summary -->
+            <div>
+              <span class="text-[11px] font-mono-code uppercase tracking-wider theme-accent-text font-semibold">Editorial Direction &amp; Post-Production</span>
+              <h3 id="modal-concept-title" class="font-editorial text-2xl font-bold mt-1">Concept Title</h3>
+              <p id="modal-post-notes" class="text-xs sm:text-sm theme-text-secondary mt-2 leading-relaxed">
+                Detailed color-grading, retouching, and lens notes.
+              </p>
+            </div>
+
+            <!-- Talent Comp-Card Spec Grid -->
+            <div class="p-4 rounded-2xl border theme-border theme-bg-secondary/70">
+              <div class="flex items-center justify-between mb-2.5">
+                <span class="font-mono-code text-[11px] font-semibold uppercase tracking-wider">Talent Comp-Card &amp; Specs</span>
+                <span id="modal-agency" class="font-mono-code text-[11px] theme-accent-text">NOVA PARIS / NYC</span>
+              </div>
+              <div class="grid grid-cols-2 gap-2.5 text-xs">
+                <div class="p-2 rounded-xl theme-bg-card border theme-border">
+                  <span class="theme-text-muted block text-[10px] uppercase">Height / Build</span>
+                  <strong id="modal-height">179 cm / 5'10.5"</strong>
+                </div>
+                <div class="p-2 rounded-xl theme-bg-card border theme-border">
+                  <span class="theme-text-muted block text-[10px] uppercase">Lighting Rig</span>
+                  <strong id="modal-lighting">Studio Strobe</strong>
+                </div>
+                <div class="p-2 rounded-xl theme-bg-card border theme-border">
+                  <span class="theme-text-muted block text-[10px] uppercase">Wardrobe Aesthetic</span>
+                  <strong id="modal-wardrobe">Haute Couture</strong>
+                </div>
+                <div class="p-2 rounded-xl theme-bg-card border theme-border">
+                  <span class="theme-text-muted block text-[10px] uppercase">Hair &amp; Makeup</span>
+                  <strong id="modal-makeup">Glass Skin Editorial</strong>
+                </div>
+              </div>
+            </div>
+
+            <!-- AI Look Generator & Prompt Recipe Studio -->
+            <div class="p-4 rounded-2xl border theme-border theme-bg-secondary/70 space-y-3">
+              <div class="flex items-center justify-between">
+                <span class="font-mono-code text-[11px] font-semibold uppercase tracking-wider flex items-center gap-1.5">
+                  <span>✨ AI Image Prompt Recipe</span>
+                </span>
+                <button onclick="copyModalPrompt()" id="copy-prompt-btn" class="px-2.5 py-1 rounded-lg border theme-border theme-bg-card text-[11px] font-medium hover:opacity-80 cursor-pointer">
+                  Copy Prompt
+                </button>
+              </div>
+              <p id="modal-ai-prompt" class="font-mono-code text-[11px] leading-relaxed p-3 rounded-xl theme-bg-card border theme-border theme-text-secondary">
+                Prompt recipe...
+              </p>
+
+              <!-- Interactive AI Variation Simulator -->
+              <div class="flex flex-wrap items-center gap-2 pt-1">
+                <select id="ai-variation-lens" class="flex-1 px-2.5 py-2 rounded-xl border theme-border theme-bg-card text-xs">
+                  <option value="85mm f/1.2 Anamorphic">Lens: 85mm f/1.2 Anamorphic</option>
+                  <option value="50mm Hasselblad Medium Format">Lens: 50mm Medium Format</option>
+                  <option value="35mm Kodak Portra 400 Film">Stock: 35mm Kodak Portra 400</option>
+                  <option value="135mm Editorial Telephoto">Lens: 135mm Telephoto Compression</option>
+                </select>
+                <button onclick="simulateAiVariation()" id="generate-ai-btn" class="px-3.5 py-2 rounded-xl theme-accent-bg text-xs font-semibold cursor-pointer">
+                  ⚡ Generate AI Variation
+                </button>
+              </div>
+              <div id="ai-variation-status" class="hidden text-[11px] font-mono-code theme-accent-text"></div>
+            </div>
+          </div>
+
+          <!-- Action Buttons: Shortlist & Direct Licensing Checkout -->
+          <div class="pt-3 border-t theme-border flex flex-col sm:flex-row gap-2.5">
+            <button onclick="toggleShortlistFromModal()" id="modal-shortlist-btn" class="flex-1 py-3 px-4 rounded-xl border theme-border theme-bg-secondary text-xs font-semibold hover:opacity-90 cursor-pointer">
+              + Save to Casting Shortlist
+            </button>
+            <button onclick="bookLookImmediately()" class="flex-1 py-3 px-4 rounded-xl theme-accent-bg text-xs font-semibold shadow-sm cursor-pointer">
+              License / Book Look ($450)
+            </button>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </div>
+
+  <!-- ========================================================================
+       SLIDE-OUT CASTING SHORTLIST & STRIPE-STYLE CARD CHECKOUT DRAWER
+       ======================================================================== -->
+  <div id="shortlist-drawer" class="fixed inset-0 z-50 hidden bg-black/70 backdrop-blur-sm justify-end">
+    <div class="w-full max-w-lg h-full theme-bg-card border-l theme-border flex flex-col justify-between overflow-y-auto p-5 sm:p-6">
+      <div>
+        <!-- Drawer Header -->
+        <div class="flex items-center justify-between pb-4 border-b theme-border">
+          <div>
+            <h2 class="font-editorial text-2xl font-bold">Casting Shortlist &amp; Licensing</h2>
+            <p class="text-xs theme-text-secondary">Select campaign usage tier &amp; complete instant card checkout</p>
+          </div>
+          <button onclick="toggleShortlistDrawer(false)" class="w-9 h-9 rounded-xl border theme-border theme-bg-secondary flex items-center justify-center text-sm font-bold cursor-pointer">✕</button>
+        </div>
+
+        <!-- Saved Looks List -->
+        <div id="shortlist-items-container" class="my-4 space-y-2.5 max-h-60 overflow-y-auto pr-1">
+          <!-- Populated dynamically -->
+        </div>
+
+        <!-- Campaign License Tier Selector -->
+        <div class="p-4 rounded-2xl border theme-border theme-bg-secondary/70 space-y-2.5 mb-4">
+          <label class="block font-mono-code text-[11px] font-semibold uppercase">Select Usage &amp; Booking Tier</label>
+          <select id="license-tier-select" onchange="renderShortlistDrawer()" class="w-full px-3 py-2.5 rounded-xl border theme-border theme-bg-card text-xs font-medium">
+            <option value="450">Editorial Digital &amp; Lookbook License — $450 / look</option>
+            <option value="1250">Global Commercial Brand Campaign — $1,250 / look</option>
+            <option value="2800">Full Talent Day-Rate + Raw &amp; Graded Master Pack — $2,800 / look</option>
+          </select>
+          <div class="flex items-center justify-between text-xs pt-2 border-t theme-border">
+            <span class="theme-text-secondary">Estimated Total (<span id="checkout-item-count">0</span> looks)</span>
+            <strong id="checkout-total-price" class="font-mono-code text-base theme-accent-text">$0</strong>
+          </div>
+        </div>
+
+        <!-- Stripe-Style Card Checkout Form -->
+        <form id="stripe-checkout-form" onsubmit="processCardCheckout(event)" class="p-4 rounded-2xl border theme-border theme-bg-secondary/40 space-y-3">
+          <div class="flex items-center justify-between">
+            <span class="font-mono-code text-[11px] font-semibold uppercase">Card Checkout (Visa / Mastercard / Amex)</span>
+            <button type="button" onclick="autofillTestCard()" class="text-[11px] underline theme-accent-text cursor-pointer">Fill Test Visa</button>
+          </div>
+
+          <input id="checkout-agency-name" type="text" required placeholder="Agency / Brand / Casting Director Name" class="w-full px-3 py-2 rounded-xl border theme-border theme-bg-card text-xs" />
+
+          <div class="relative">
+            <input id="checkout-card-number" type="text" required maxlength="19" placeholder="Card Number (4242 •••• •••• 4242)" class="w-full px-3 py-2 rounded-xl border theme-border theme-bg-card font-mono-code text-xs" />
+            <span class="absolute right-3 top-1/2 -translate-y-1/2 font-mono-code text-[10px] theme-text-muted">VISA / MC / AMEX</span>
+          </div>
+
+          <div class="grid grid-cols-2 gap-2.5">
+            <input id="checkout-card-exp" type="text" required maxlength="5" placeholder="MM/YY" class="w-full px-3 py-2 rounded-xl border theme-border theme-bg-card font-mono-code text-xs" />
+            <input id="checkout-card-cvc" type="text" required maxlength="4" placeholder="CVC" class="w-full px-3 py-2 rounded-xl border theme-border theme-bg-card font-mono-code text-xs" />
+          </div>
+
+          <button type="submit" class="w-full py-3 rounded-xl theme-accent-bg text-xs font-bold uppercase tracking-wider shadow cursor-pointer">
+            Confirm Booking &amp; Download Comp-Card Receipt
+          </button>
+        </form>
+
+        <!-- Instant Downloadable Receipt Banner -->
+        <div id="checkout-receipt-box" class="hidden mt-4 p-4 rounded-2xl border border-emerald-500/40 bg-emerald-500/10 space-y-2">
+          <div class="flex items-center justify-between">
+            <span class="text-xs font-bold text-emerald-500">✓ PAYMENT AUTHORIZED &amp; LICENSE ISSUED</span>
+            <span id="receipt-tx-id" class="font-mono-code text-[11px]">TX-CNV-9921</span>
+          </div>
+          <p id="receipt-summary-text" class="text-xs theme-text-secondary"></p>
+          <button onclick="downloadReceiptFile()" class="w-full py-2 rounded-xl bg-emerald-600 text-white text-xs font-semibold hover:bg-emerald-700 cursor-pointer">
+            ⬇ Download Official Comp-Card &amp; License Receipt (.txt)
+          </button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- ========================================================================
+       GITHUB & FULL-STACK NEXT.JS + PRISMA REPOSITORY BLUEPRINT MODAL
+       ======================================================================== -->
+  <div id="repo-modal" class="fixed inset-0 z-50 hidden bg-black/80 backdrop-blur-md overflow-y-auto p-3 sm:p-6">
+    <div class="max-w-4xl mx-auto rounded-3xl border theme-border theme-bg-card theme-shadow overflow-hidden my-4">
+      <div class="flex items-center justify-between px-6 py-4 border-b theme-border theme-bg-secondary">
+        <div>
+          <h2 class="font-editorial text-2xl font-bold">CASTING NOVA 1000 — Full-Stack GitHub Repository Blueprint</h2>
+          <p class="text-xs theme-text-secondary">Next.js App Router + Prisma ORM + Pexels/AI Seed Script (`CNV-0001` to `CNV-1000`) + Git Push Commands</p>
+        </div>
+        <button onclick="closeRepoModal()" class="w-9 h-9 rounded-xl border theme-border theme-bg-card flex items-center justify-center text-sm font-bold cursor-pointer">✕</button>
+      </div>
+
+      <div class="p-6 space-y-5 text-xs">
+        <!-- Git Commands Block -->
+        <div>
+          <div class="flex items-center justify-between mb-1.5">
+            <span class="font-mono-code font-bold uppercase theme-accent-text">1. Initialize &amp; Push to GitHub</span>
+            <button onclick="copyCodeBlock('git-commands-code')" class="px-2.5 py-1 rounded border theme-border theme-bg-secondary cursor-pointer">Copy Git Commands</button>
+          </div>
+          <pre id="git-commands-code" class="p-3.5 rounded-xl bg-zinc-950 text-zinc-100 font-mono-code overflow-x-auto leading-relaxed">git init
+git add .
+git commit -m "feat: initialize CASTING NOVA 1000 (CNV-1000) full-stack lookbook platform"
+git branch -M main
+git remote add origin https://github.com/YOUR_USERNAME/casting-nova-1000.git
+git push -u origin main</pre>
+        </div>
+
+        <!-- .env.example -->
+        <div>
+          <div class="flex items-center justify-between mb-1.5">
+            <span class="font-mono-code font-bold uppercase theme-accent-text">2. .env.example &amp; Database Seed</span>
+            <button onclick="copyCodeBlock('env-example-code')" class="px-2.5 py-1 rounded border theme-border theme-bg-secondary cursor-pointer">Copy .env</button>
+          </div>
+          <pre id="env-example-code" class="p-3.5 rounded-xl bg-zinc-950 text-zinc-100 font-mono-code overflow-x-auto leading-relaxed">DATABASE_URL="file:./dev.db"
+PEXELS_API_KEY="your_pexels_api_key_here"
+OPENAI_API_KEY="your_openai_or_replicate_key_here"
+STRIPE_SECRET_KEY="sk_test_your_stripe_secret_key"
+NEXT_PUBLIC_STRIPE_PUBLISHABLE_KEY="pk_test_your_stripe_publishable_key"
+
+# Run Prisma migration & seed all 1,000 unique CNV looks:
+# npx prisma migrate dev --name init && npm run seed</pre>
+        </div>
+
+        <!-- Prisma Schema & Seed Blueprint -->
+        <div>
+          <div class="flex items-center justify-between mb-1.5">
+            <span class="font-mono-code font-bold uppercase theme-accent-text">3. prisma/schema.prisma &amp; prisma/seed.ts</span>
+            <button onclick="copyCodeBlock('prisma-schema-code')" class="px-2.5 py-1 rounded border theme-border theme-bg-secondary cursor-pointer">Copy Prisma Schema</button>
+          </div>
+          <pre id="prisma-schema-code" class="p-3.5 rounded-xl bg-zinc-950 text-zinc-100 font-mono-code overflow-x-auto leading-relaxed">model TalentLook {
+  id              String   @id @default(cuid())
+  catalogId       String   @unique // CNV-0001 to CNV-1000
+  talentName      String
+  archetype       String   // "Model" | "Actress"
+  category        String
+  stylingConcept  String
+  lightingMood    String
+  wardrobeStyle   String
+  makeupAesthetic String
+  postGradeLut    String
+  aiPromptRecipe  String
+  heroImageUrl    String
+  showreelVideo   String
+  createdAt       DateTime @default(now())
+}</pre>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Toast Notification Pill -->
+  <div id="toast-notification" class="fixed bottom-5 right-5 z-50 hidden px-4 py-3 rounded-2xl theme-accent-bg text-xs font-semibold shadow-xl"></div>
+
+  <!-- ========================================================================
+       JAVASCRIPT ENGINE: 1,000 UNIQUE LOOKS GENERATOR, AUDIO & INTERACTIVITY
+       ======================================================================== -->
+  <script>
+    /* ------------------------------------------------------------------------
+       A. CURATED HIGH-RESOLUTION EDITORIAL PORTRAITS & RUNWAY VIDEO ASSETS
+       ------------------------------------------------------------------------ */
+    const EDITORIAL_PORTRAITS = [
+      "https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&w=900&q=85",
+      "https://images.unsplash.com/photo-1529626455594-4ff0802cfb7e?auto=format&fit=crop&w=900&q=85",
+      "https://images.unsplash.com/photo-1524504388940-b1c1722653e1?auto=format&fit=crop&w=900&q=85",
+      "https://images.unsplash.com/photo-1517841905240-472988babdf9?auto=format&fit=crop&w=900&q=85",
+      "https://images.unsplash.com/photo-1531746020798-e6953c6e8e04?auto=format&fit=crop&w=900&q=85",
+      "https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?auto=format&fit=crop&w=900&q=85",
+      "https://images.unsplash.com/photo-1506794778202-cad84cf45f1d?auto=format&fit=crop&w=900&q=85",
+      "https://images.unsplash.com/photo-1519085360753-af0119f7cbe7?auto=format&fit=crop&w=900&q=85",
+      "https://images.unsplash.com/photo-1488426862026-3ee34a7d66df?auto=format&fit=crop&w=900&q=85",
+      "https://images.unsplash.com/photo-1544005313-94ddf0286df2?auto=format&fit=crop&w=900&q=85",
+      "https://images.unsplash.com/photo-1500648767791-00dcc994a43e?auto=format&fit=crop&w=900&q=85",
+      "https://images.unsplash.com/photo-1515886657613-9f3515b0c78f?auto=format&fit=crop&w=900&q=85",
+      "https://images.unsplash.com/photo-1509631179647-0177331693ae?auto=format&fit=crop&w=900&q=85",
+      "https://images.unsplash.com/photo-1494790108377-be9c29b29330?auto=format&fit=crop&w=900&q=85",
+      "https://images.unsplash.com/photo-1539571696357-5a69c17a67c6?auto=format&fit=crop&w=900&q=85",
+      "https://images.unsplash.com/photo-1521119989659-a83eee488004?auto=format&fit=crop&w=900&q=85",
+      "https://images.unsplash.com/photo-1529139574466-a303027c1d8b?auto=format&fit=crop&w=900&q=85",
+      "https://images.unsplash.com/photo-1496440737103-cd596325d314?auto=format&fit=crop&w=900&q=85",
+      "https://images.unsplash.com/photo-1502823403499-6ccfcf4fb453?auto=format&fit=crop&w=900&q=85",
+      "https://images.unsplash.com/photo-1524250502761-1ac6f2e30d43?auto=format&fit=crop&w=900&q=85"
+    ];
+
+    const RUNWAY_SHOWREEL_VIDEOS = [
+      "https://assets.mixkit.co/videos/preview/mixkit-woman-modeling-in-front-of-a-neon-light-39879-large.mp4",
+      "https://assets.mixkit.co/videos/preview/mixkit-fashion-model-posing-in-neon-lights-39882-large.mp4",
+      "https://assets.mixkit.co/videos/preview/mixkit-young-woman-posing-in-a-studio-with-colored-lights-39885-large.mp4"
+    ];
+
+    const CATEGORIES = [
+      { id: "ALL", label: "All 1,000 Looks" },
+      { id: "Cinema & Red Carpet Glam", label: "Cinema & Red Carpet Glam" },
+      { id: "High-Fashion Editorial & Vogue-Style", label: "High-Fashion Editorial" },
+      { id: "Commercial & Brand Campaign Looks", label: "Commercial & Brand" },
+      { id: "Character & Screen-Test Personas", label: "Character & Screen-Test" },
+      { id: "Runway & Street-Style Couture", label: "Runway & Street Couture" },
+      { id: "Before vs. After Post-Production Showcase", label: "Before vs. After Showcase" }
+    ];
+
+    /* ------------------------------------------------------------------------
+       B. DETERMINISTIC ALGORITHMIC GENERATOR FOR 1,000 UNIQUE LOOKS
+       ------------------------------------------------------------------------ */
+    const FIRST_NAMES = [
+      "Seraphina", "Valentina", "Kaelen", "Aurelia", "Soren", "Camille", "Zara", "Matteo",
+      "Isolde", "Dante", "Nadia", "Celeste", "Julian", "Mireille", "Freya", "cassian",
+      "Amara", "Lucian", "Elodie", "Thalia", "Rafael", "Vesper", "Noemi", "Sebastian",
+      "Anouk", "Elias", "Genevieve", "Kieran", "Yuki", "Sienna", "Darius", "Paloma",
+      "Octavia", "Henrik", "Chiara", "Idris", "Solene", "Maxim", "Astrid", "Lorenzo"
+    ];
+
+    const LAST_NAMES = [
+      "Vance", "Moreau", "Kovacs", "Bellini", "Lindqvist", "Delacroix", "Alvarez", "Mercer",
+      "Fontaine", "Kuroda", "Castellano", "Beaumont", "Sato", "Volkov", "Rousseau", "Sterling",
+      "Montoya", "Bergstrom", "De La Cruz", "Navarro", "Kensington", "Takahashi", "Visconti", "Bauer",
+      "Sinclair"
+    ];
+
+    const STYLING_PREFIXES = [
+      "Chiaroscuro Silk", "Velvet Premiere", "Anamorphic Neo-Noir", "Sculpted Alabaster",
+      "Gilded Riviera", "Brutalist Chrome", "Midnight Cannes", "Avant-Garde Origami",
+      "Liquid Mercury", "Saffron Dusk", "Obsidian Tailored", "Porcelain Dew",
+      "Cyber-Baroque", "Venetian Velvet", "Solaris Bronze", "Monolith Trench",
+      "Opalescent Satin", "Parisian Nocturne", "Imperial Brocade", "Kinetic Couture"
+    ];
+
+    const STYLING_SUFFIXES = [
+      "Close-Up Study", "Screen-Test Portrait", "Campaign Keyframe", "Runway Finale",
+      "Editorial Cover", "After-Work Master", "Director's Cut Frame", "Lookbook Plate",
+      "Atelier Silhouette", "Cinema Still"
+    ];
+
+    const LIGHTING_MOODS = ["Studio Strobe", "Golden Hour", "Neon Noir", "Monochrome"];
+    const WARDROBE_STYLES = [
+      "Haute Couture Gown",
+      "Avant-Garde Tailoring",
+      "Luxury Minimalist Silk",
+      "Cyberpunk Tech-Couture",
+      "Period Cinema Costume",
+      "Off-Duty Street Leather"
+    ];
+    const MAKEUP_AESTHETICS = [
+      "Glass-Skin Dewy Editorial",
+      "Smoked Espresso Cinema Liner",
+      "Crimson Velvet Lip & Matte Porcelain",
+      "Metallic Chrome Foil Highlight",
+      "No-Makeup Raw Indie Film Texture",
+      "Sculpted Bronzed Couture Contour"
+    ];
+    const LUT_GRADES = [
+      { name: "Kodak 2383 Print Emulation", filter: "contrast(1.14) saturate(1.18) brightness(1.02)", tint: "rgba(212, 175, 55, 0.14)" },
+      { name: "ARRI LogC3 Teal & Amber", filter: "contrast(1.18) saturate(1.12) hue-rotate(-6deg)", tint: "rgba(14, 165, 233, 0.16)" },
+      { name: "Ilford HP5 Silver Halide B&W", filter: "grayscale(1) contrast(1.28) brightness(1.03)", tint: "rgba(255, 255, 255, 0.08)" },
+      { name: "Cannes Velvet Crimson Grade", filter: "contrast(1.16) saturate(1.24) sepia(0.12)", tint: "rgba(190, 18, 60, 0.16)" },
+      { name: "Tokyo Neon Cyberpunk Halation", filter: "contrast(1.22) saturate(1.32) hue-rotate(8deg)", tint: "rgba(168, 85, 247, 0.18)" },
+      { name: "Milan Alabaster Soft-Highlight", filter: "contrast(1.08) saturate(0.94) brightness(1.06)", tint: "rgba(245, 235, 224, 0.18)" }
+    ];
+    const AGENCIES = [
+      "NOVA PARIS / MILAN", "IMG CINEMA DIVISION", "ELITE RUNWAY LAB",
+      "A24 TALENT CASTING", "VOGUE STUDIO ROSTER", "DNA NEW YORK / TOKYO"
+    ];
+
+    // Generate all 1,000 unique entries deterministically (CNV-0001 to CNV-1000)
+    const ALL_LOOKS = Array.from({ length: 1000 }, (_, idx) => {
+      const num = idx + 1;
+      const catalogId = `CNV-${String(num).padStart(4, "0")}`;
+
+      // Coprime stride indices ensure every single one of the 1,000 combinations is unique
+      const firstName = FIRST_NAMES[(idx * 7 + 3) % FIRST_NAMES.length];
+      const lastName = LAST_NAMES[(idx * 11 + 5) % LAST_NAMES.length];
+      const talentName = `${firstName.charAt(0).toUpperCase() + firstName.slice(1)} ${lastName}`;
+
+      const archetype = idx % 2 === 0 ? "Model" : "Actress";
+      const categoryObj = CATEGORIES[1 + ((idx * 3 + Math.floor(idx / 7)) % (CATEGORIES.length - 1))];
+      const lighting = LIGHTING_MOODS[(idx * 5 + 1) % LIGHTING_MOODS.length];
+      const wardrobe = WARDROBE_STYLES[(idx * 7 + 2) % WARDROBE_STYLES.length];
+      const makeup = MAKEUP_AESTHETICS[(idx * 13 + 4) % MAKEUP_AESTHETICS.length];
+      const lut = LUT_GRADES[(idx * 3 + 2) % LUT_GRADES.length];
+      const agency = AGENCIES[idx % AGENCIES.length];
+
+      const prefix = STYLING_PREFIXES[(idx * 17 + Math.floor(idx / 20)) % STYLING_PREFIXES.length];
+      const suffix = STYLING_SUFFIXES[(idx * 9 + Math.floor(idx / 40)) % STYLING_SUFFIXES.length];
+      const stylingConcept = `${prefix} ${suffix} #${num}`;
+
+      // Select primary + 4 secondary angles from curated portrait pool
+      const baseImgIdx = idx % EDITORIAL_PORTRAITS.length;
+      const frames = [
+        {
+          label: "01 // Hero Close-Up",
+          img: EDITORIAL_PORTRAITS[baseImgIdx],
+          cropClass: "object-top scale-105",
+          filter: lut.filter
+        },
+        {
+          label: "02 // Full Silhouette",
+          img: EDITORIAL_PORTRAITS[(baseImgIdx + 3) % EDITORIAL_PORTRAITS.length],
+          cropClass: "object-center scale-100",
+          filter: lut.filter
+        },
+        {
+          label: "03 // 3/4 Editorial",
+          img: EDITORIAL_PORTRAITS[(baseImgIdx + 7) % EDITORIAL_PORTRAITS.length],
+          cropClass: "object-center scale-110",
+          filter: `${lut.filter} brightness(1.04)`
+        },
+        {
+          label: "04 // BTS Lighting",
+          img: EDITORIAL_PORTRAITS[(baseImgIdx + 11) % EDITORIAL_PORTRAITS.length],
+          cropClass: "object-center scale-100",
+          filter: "contrast(1.05) saturate(0.85)"
+        },
+        {
+          label: "05 // Cover Plate",
+          img: EDITORIAL_PORTRAITS[(baseImgIdx + 15) % EDITORIAL_PORTRAITS.length],
+          cropClass: "object-top scale-100",
+          filter: `${lut.filter} contrast(1.12)`
+        }
+      ];
+
+      const heightCm = 173 + (idx % 15);
+      const heightFt = `${Math.floor(heightCm / 30.48)}'${Math.round((heightCm / 2.54) % 12)}"`;
+
+      const aiPromptRecipe = `[${catalogId}] Ultra-high-fashion ${archetype.toLowerCase()} portrait of ${talentName}, ${stylingConcept}, wearing ${wardrobe.toLowerCase()}, ${makeup.toLowerCase()}, ${lighting.toLowerCase()} key light, shot on ARRI Alexa 65 + 85mm Panavision Primo lens, graded with ${lut.name}, 8k editorial magazine texture, micro-skin detail --ar 4:5 --v 6.1`;
+
+      return {
+        index: idx,
+        num,
+        catalogId,
+        talentName,
+        archetype,
+        category: categoryObj.id,
+        stylingConcept,
+        lighting,
+        wardrobe,
+        makeup,
+        lut,
+        agency,
+        height: `${heightCm} cm / ${heightFt}`,
+        frames,
+        showreelVideo: RUNWAY_SHOWREEL_VIDEOS[idx % RUNWAY_SHOWREEL_VIDEOS.length],
+        aiPromptRecipe,
+        postNotes: `After-work finishing pipeline: Frequency-separation skin micro-retouching, stray-hair cleanup, custom ${lut.name} 3D LUT color transform, and optical halation pass tailored for ${categoryObj.id}.`
+      };
+    });
+
+    /* ------------------------------------------------------------------------
+       C. APPLICATION STATE
+       ------------------------------------------------------------------------ */
+    let currentCategory = "ALL";
+    let currentPage = 1;
+    const ITEMS_PER_PAGE = 50;
+    let filteredLooks = [...ALL_LOOKS];
+    let activeModalLook = null;
+    let activeFrameIndex = 0;
+    let isZoomed = false;
+    let shortlistIds = new Set(["CNV-0001", "CNV-0014"]);
+
+    /* ------------------------------------------------------------------------
+       D. 5-THEME PERSISTENT SWITCHER
+       ------------------------------------------------------------------------ */
+    function setTheme(themeName) {
+      document.documentElement.setAttribute("data-theme", themeName);
+      localStorage.setItem("cnv1000_theme", themeName);
+
+      document.querySelectorAll("[data-theme-btn]").forEach((btn) => {
+        const isActive = btn.getAttribute("data-theme-btn") === themeName;
+        if (isActive) {
+          btn.classList.add("theme-accent-bg", "shadow-sm");
+        } else {
+          btn.classList.remove("theme-accent-bg", "shadow-sm");
+        }
+      });
+    }
+
+    /* ------------------------------------------------------------------------
+       E. CATEGORY TABS, FILTERING & PAGINATION (50 PER PAGE, 20 PAGES)
+       ------------------------------------------------------------------------ */
+    function renderCategoryTabs() {
+      const container = document.getElementById("category-tabs");
+      container.innerHTML = CATEGORIES.map((cat) => {
+        const isActive = currentCategory === cat.id;
+        return `
+          <button
+            onclick="selectCategory('${cat.id}')"
+            class="px-4 py-2 rounded-xl text-xs font-semibold whitespace-nowrap border cursor-pointer transition-all ${
+              isActive
+                ? "theme-accent-bg theme-accent-border shadow-sm"
+                : "theme-bg-card theme-border theme-text-secondary hover:theme-text-primary"
+            }"
+          >
+            ${cat.label}
+          </button>
+        `;
+      }).join("");
+    }
+
+    function selectCategory(categoryId) {
+      currentCategory = categoryId;
+      currentPage = 1;
+      renderCategoryTabs();
+      applyFilters();
+    }
+
+    function applyFilters() {
+      const query = document.getElementById("search-input").value.trim().toLowerCase();
+      const archetype = document.getElementById("filter-archetype").value;
+      const lighting = document.getElementById("filter-lighting").value;
+      const wardrobe = document.getElementById("filter-wardrobe").value;
+
+      document.getElementById("clear-search-btn").classList.toggle("hidden", !query);
+
+      filteredLooks = ALL_LOOKS.filter((look) => {
+        if (currentCategory !== "ALL" && look.category !== currentCategory) return false;
+        if (archetype !== "ALL" && look.archetype !== archetype) return false;
+        if (lighting !== "ALL" && look.lighting !== lighting) return false;
+        if (wardrobe !== "ALL" && look.wardrobe !== wardrobe) return false;
+
+        if (query) {
+          const haystack = `${look.catalogId} ${look.talentName} ${look.stylingConcept} ${look.wardrobe} ${look.lighting} ${look.category}`.toLowerCase();
+          if (!haystack.includes(query)) return false;
+        }
+        return true;
+      });
+
+      currentPage = 1;
+      renderCatalogPage();
+    }
+
+    function clearSearch() {
+      document.getElementById("search-input").value = "";
+      applyFilters();
+    }
+
+    function resetAllFilters() {
+      currentCategory = "ALL";
+      document.getElementById("search-input").value = "";
+      document.getElementById("filter-archetype").value = "ALL";
+      document.getElementById("filter-lighting").value = "ALL";
+      document.getElementById("filter-wardrobe").value = "ALL";
+      renderCategoryTabs();
+      applyFilters();
+    }
+
+    function goToPage(page) {
+      const totalPages = Math.max(1, Math.ceil(filteredLooks.length / ITEMS_PER_PAGE));
+      currentPage = Math.min(Math.max(1, page), totalPages);
+      renderCatalogPage();
+      window.scrollTo({ top: 220, behavior: "smooth" });
+    }
+
+    function renderCatalogPage() {
+      const grid = document.getElementById("looks-grid");
+      const emptyState = document.getElementById("empty-state");
+      const totalItems = filteredLooks.length;
+      const totalPages = Math.max(1, Math.ceil(totalItems / ITEMS_PER_PAGE));
+
+      if (totalItems === 0) {
+        grid.innerHTML = "";
+        emptyState.classList.remove("hidden");
+        document.getElementById("results-summary").textContent = "0 looks";
+        document.getElementById("page-indicator-badge").textContent = "PAGE 0 OF 0";
+        document.getElementById("pagination-top").innerHTML = "";
+        document.getElementById("pagination-bottom").innerHTML = "";
+        return;
+      }
+
+      emptyState.classList.add("hidden");
+      const startIdx = (currentPage - 1) * ITEMS_PER_PAGE;
+      const endIdx = Math.min(startIdx + ITEMS_PER_PAGE, totalItems);
+      const pageItems = filteredLooks.slice(startIdx, endIdx);
+
+      // Update counters
+      document.getElementById("results-summary").textContent = `Showing ${startIdx + 1}–${endIdx} of ${totalItems.toLocaleString()}`;
+      document.getElementById("page-indicator-badge").textContent = `PAGE ${currentPage} OF ${totalPages}`;
+      document.getElementById("active-category-label").textContent =
+        currentCategory === "ALL" ? "Complete 1,000 After-Work Demo Catalog" : currentCategory;
+      document.getElementById("bottom-range-text").textContent =
+        `${pageItems[0].catalogId} to ${pageItems[pageItems.length - 1].catalogId}`;
+
+      // Render 50 Look Cards
+      grid.innerHTML = pageItems.map((look) => {
+        const isSaved = shortlistIds.has(look.catalogId);
+        return `
+          <article class="look-card group rounded-2xl border theme-border theme-bg-card theme-shadow overflow-hidden flex flex-col justify-between">
+            <div>
+              <!-- Portrait Frame -->
+              <div onclick="openLookModal('${look.catalogId}')" class="relative aspect-[4/5] w-full overflow-hidden bg-zinc-900 cursor-pointer">
+                <img
+                  src="${look.frames[0].img}"
+                  alt="${look.catalogId} — ${look.talentName}"
+                  loading="lazy"
+                  style="filter: ${look.lut.filter};"
+                  onerror="this.src='https://placehold.co/600x750/18181b/e4e4e7?text=${look.catalogId}'"
+                  class="look-card-img w-full h-full object-cover object-top"
+                />
+                <div class="absolute inset-0 pointer-events-none mix-blend-overlay" style="background-color: ${look.lut.tint};"></div>
+                <div class="absolute inset-0 bg-gradient-to-t from-black/75 via-transparent to-black/25"></div>
+
+                <!-- Top ID & Archetype Badges -->
+                <div class="absolute top-2.5 left-2.5 right-2.5 flex items-center justify-between gap-1.5">
+                  <span class="font-mono-code text-[11px] font-bold px-2.5 py-0.5 rounded-lg bg-black/75 text-white backdrop-blur-sm border border-white/15">
+                    ${look.catalogId}
+                  </span>
+                  <span class="text-[10px] font-semibold uppercase tracking-wider px-2 py-0.5 rounded-lg backdrop-blur-sm ${
+                    look.archetype === "Actress"
+                      ? "bg-amber-500/90 text-black"
+                      : "bg-white/90 text-black"
+                  }">
+                    ${look.archetype}
+                  </span>
+                </div>
+
+                <!-- Bottom Quick Overlay Info -->
+                <div class="absolute bottom-2.5 left-2.5 right-2.5 text-white">
+                  <div class="text-[10px] font-mono-code text-white/80 uppercase tracking-wider truncate">
+                    ${look.lighting} • ${look.lut.name.split(" ")[0]} LUT
+                  </div>
+                  <h3 class="font-editorial text-lg font-bold leading-tight truncate mt-0.5">
+                    ${look.talentName}
+                  </h3>
+                </div>
+              </div>
+
+              <!-- Card Metadata Body -->
+              <div class="p-3.5 space-y-2">
+                <p onclick="openLookModal('${look.catalogId}')" class="text-xs font-semibold leading-snug line-clamp-1 cursor-pointer hover:underline">
+                  ${look.stylingConcept}
+                </p>
+                <div class="flex flex-wrap gap-1">
+                  <span class="text-[10px] px-2 py-0.5 rounded-md theme-badge truncate max-w-full">${look.wardrobe}</span>
+                </div>
+              </div>
+            </div>
+
+            <!-- Card Footer Actions -->
+            <div class="px-3.5 pb-3.5 pt-1 flex items-center gap-2">
+              <button onclick="openLookModal('${look.catalogId}')" class="flex-1 py-2 px-2.5 rounded-xl border theme-border theme-bg-secondary hover:opacity-85 text-[11px] font-semibold cursor-pointer">
+                Comp-Card &amp; 5 Frames
+              </button>
+              <button
+                onclick="toggleShortlistId('${look.catalogId}')"
+                title="${isSaved ? "Remove from Shortlist" : "Save to Casting Shortlist"}"
+                class="w-8 h-8 rounded-xl border flex items-center justify-center text-xs font-bold cursor-pointer ${
+                  isSaved ? "theme-accent-bg theme-accent-border" : "theme-border theme-bg-card"
+                }"
+              >
+                ${isSaved ? "★" : "☆"}
+              </button>
+            </div>
+          </article>
+        `;
+      }).join("");
+
+      renderPaginationControls(totalPages);
+    }
+
+    function renderPaginationControls(totalPages) {
+      const buildButtons = () => {
+        let html = `
+          <button onclick="goToPage(${currentPage - 1})" ${currentPage === 1 ? "disabled" : ""} class="px-2.5 py-1.5 rounded-lg border theme-border theme-bg-card text-xs font-medium disabled:opacity-40 cursor-pointer">
+            Prev
+          </button>
+        `;
+
+        for (let p = 1; p <= totalPages; p++) {
+          if (
+            p === 1 ||
+            p === totalPages ||
+            (p >= currentPage - 2 && p <= currentPage + 2)
+          ) {
+            const active = p === currentPage;
+            html += `
+              <button onclick="goToPage(${p})" class="w-8 h-8 rounded-lg font-mono-code text-xs font-semibold border cursor-pointer ${
+                active
+                  ? "theme-accent-bg theme-accent-border"
+                  : "theme-border theme-bg-card hover:opacity-80"
+              }">
+                ${p}
+              </button>
+            `;
+          } else if (p === currentPage - 3 || p === currentPage + 3) {
+            html += `<span class="px-1 text-xs theme-text-muted">…</span>`;
+          }
+        }
+
+        html += `
+          <button onclick="goToPage(${currentPage + 1})" ${currentPage === totalPages ? "disabled" : ""} class="px-2.5 py-1.5 rounded-lg border theme-border theme-bg-card text-xs font-medium disabled:opacity-40 cursor-pointer">
+            Next
+          </button>
+        `;
+        return html;
+      };
+
+      const markup = buildButtons();
+      document.getElementById("pagination-top").innerHTML = markup;
+      document.getElementById("pagination-bottom").innerHTML = markup;
+    }
+
+    /* ------------------------------------------------------------------------
+       F. FULL-SCREEN COMP-CARD MODAL, 5 FRAMES, SLIDER & SHOWREEL AUDIO
+       ------------------------------------------------------------------------ */
+    function openLookModal(catalogId) {
+      const look = ALL_LOOKS.find((item) => item.catalogId === catalogId);
+      if (!look) return;
+
+      activeModalLook = look;
+      activeFrameIndex = 0;
+      isZoomed = false;
+
+      document.getElementById("modal-look-id").textContent = look.catalogId;
+      document.getElementById("modal-talent-name").textContent = look.talentName;
+      document.getElementById("modal-subtitle").textContent = `${look.archetype} • ${look.category}`;
+      document.getElementById("modal-concept-title").textContent = look.stylingConcept;
+      document.getElementById("modal-post-notes").textContent = look.postNotes;
+      document.getElementById("modal-agency").textContent = look.agency;
+      document.getElementById("modal-height").textContent = look.height;
+      document.getElementById("modal-lighting").textContent = look.lighting;
+      document.getElementById("modal-wardrobe").textContent = look.wardrobe;
+      document.getElementById("modal-makeup").textContent = look.makeup;
+      document.getElementById("modal-ai-prompt").textContent = look.aiPromptRecipe;
+      document.getElementById("modal-lut-badge").textContent = `LUT: ${look.lut.name.toUpperCase()}`;
+      document.getElementById("ai-variation-status").classList.add("hidden");
+
+      // Setup Before / After Slider Images
+      document.getElementById("compare-after-img").src = look.frames[0].img;
+      document.getElementById("compare-after-img").style.filter = look.lut.filter;
+      document.getElementById("compare-after-overlay").style.backgroundColor = look.lut.tint;
+      document.getElementById("compare-before-img").src = look.frames[0].img;
+      updateCompareSlider(50);
+      document.getElementById("compare-range").value = 50;
+
+      // Setup Motion Showreel Video
+      const videoEl = document.getElementById("modal-showreel-video");
+      const fallbackImg = document.getElementById("showreel-fallback-img");
+      videoEl.classList.remove("hidden");
+      fallbackImg.classList.add("hidden");
+      fallbackImg.src = look.frames[0].img;
+      videoEl.poster = look.frames[0].img;
+      videoEl.src = look.showreelVideo;
+      videoEl.onerror = () => {
+        videoEl.classList.add("hidden");
+        fallbackImg.classList.remove("hidden");
+      };
+
+      renderModalFrames();
+      updateModalShortlistButton();
+      setModalStageMode("frames");
+
+      document.getElementById("look-modal").classList.remove("hidden");
+      document.body.style.overflow = "hidden";
+    }
+
+    function closeLookModal() {
+      stopRunwayAudio();
+      document.getElementById("look-modal").classList.add("hidden");
+      document.body.style.overflow = "";
+    }
+
+    function navigateModalLook(delta) {
+      if (!activeModalLook) return;
+      const nextIdx = (activeModalLook.index + delta + ALL_LOOKS.length) % ALL_LOOKS.length;
+      openLookModal(ALL_LOOKS[nextIdx].catalogId);
+    }
+
+    function setModalStageMode(mode) {
+      ["frames", "compare", "showreel"].forEach((m) => {
+        document.getElementById(`stage-${m}`).classList.toggle("hidden", m !== mode);
+        const btn = document.getElementById(`stage-btn-${m}`);
+        if (m === mode) {
+          btn.classList.add("theme-accent-bg");
+        } else {
+          btn.classList.remove("theme-accent-bg");
+        }
+      });
+
+      document.getElementById("zoom-toggle-btn").classList.toggle("hidden", mode !== "frames");
+      if (mode !== "showreel") stopRunwayAudio();
+    }
+
+    function renderModalFrames() {
+      if (!activeModalLook) return;
+      const frame = activeModalLook.frames[activeFrameIndex];
+      const mainImg = document.getElementById("modal-main-img");
+      mainImg.src = frame.img;
+      mainImg.style.filter = frame.filter;
+      mainImg.style.transform = isZoomed ? "scale(1.4)" : "scale(1)";
+      document.getElementById("modal-grade-overlay").style.backgroundColor = activeModalLook.lut.tint;
+      document.getElementById("modal-frame-badge").textContent = `FRAME ${frame.label.toUpperCase()}`;
+
+      const thumbsContainer = document.getElementById("frame-thumbnails");
+      thumbsContainer.innerHTML = activeModalLook.frames.map((f, i) => `
+        <button onclick="selectModalFrame(${i})" class="group relative aspect-[4/5] rounded-xl overflow-hidden border-2 cursor-pointer ${
+          i === activeFrameIndex ? "theme-accent-border scale-[1.02]" : "border-transparent opacity-70 hover:opacity-100"
+        }">
+          <img src="${f.img}" alt="${f.label}" style="filter: ${f.filter};" class="w-full h-full object-cover" />
+          <span class="absolute bottom-0 inset-x-0 bg-black/75 text-white font-mono-code text-[9px] py-0.5 text-center truncate px-1">
+            0${i + 1}
+          </span>
+        </button>
+      `).join("");
+    }
+
+    function selectModalFrame(idx) {
+      activeFrameIndex = idx;
+      isZoomed = false;
+      renderModalFrames();
+    }
+
+    function toggleImageZoom() {
+      isZoomed = !isZoomed;
+      const mainImg = document.getElementById("modal-main-img");
+      mainImg.style.transform = isZoomed ? "scale(1.4)" : "scale(1)";
+    }
+
+    function updateCompareSlider(val) {
+      document.getElementById("compare-before-wrapper").style.width = `${val}%`;
+      document.getElementById("compare-divider").style.left = `${val}%`;
+    }
+
+    // Drag / Touch support directly on the Before/After Compare Container
+    const compareContainer = document.getElementById("compare-container");
+    const handleComparePointer = (clientX) => {
+      const rect = compareContainer.getBoundingClientRect();
+      const pct = Math.max(0, Math.min(100, ((clientX - rect.left) / rect.width) * 100));
+      document.getElementById("compare-range").value = pct;
+      updateCompareSlider(pct);
+    };
+    compareContainer.addEventListener("mousemove", (e) => {
+      if (e.buttons === 1) handleComparePointer(e.clientX);
+    });
+    compareContainer.addEventListener("touchmove", (e) => {
+      if (e.touches[0]) handleComparePointer(e.touches[0].clientX);
+    }, { passive: true });
+
+    /* ------------------------------------------------------------------------
+       G. AI PROMPT COPY & LIVE VARIATION SIMULATOR
+       ------------------------------------------------------------------------ */
+    function copyModalPrompt() {
+      if (!activeModalLook) return;
+      copyTextFallback(activeModalLook.aiPromptRecipe);
+      showToast(`Copied AI Prompt Recipe for ${activeModalLook.catalogId}`);
+    }
+
+    function simulateAiVariation() {
+      if (!activeModalLook) return;
+      const lens = document.getElementById("ai-variation-lens").value;
+      const statusEl = document.getElementById("ai-variation-status");
+      const btn = document.getElementById("generate-ai-btn");
+
+      btn.disabled = true;
+      btn.textContent = "Rendering AI Pass...";
+      statusEl.classList.remove("hidden");
+      statusEl.textContent = `⏳ Synthesizing ${activeModalLook.catalogId} variation with ${lens}...`;
+
+      setTimeout(() => {
+        btn.disabled = false;
+        btn.textContent = "⚡ Generate AI Variation";
+        const randomSeed = Math.floor(100000 + Math.random() * 900000);
+        document.getElementById("modal-ai-prompt").textContent =
+          `${activeModalLook.aiPromptRecipe} --optics "${lens}" --seed ${randomSeed}`;
+
+        // Apply subtle optical shift to preview frame
+        const mainImg = document.getElementById("modal-main-img");
+        mainImg.style.filter = `${activeModalLook.lut.filter} contrast(1.2) saturate(1.22)`;
+        statusEl.textContent = `✓ AI Variation Rendered (Seed #${randomSeed} • ${lens})`;
+        showToast(`Generated AI Variation #${randomSeed}`);
+      }, 650);
+    }
+
+    /* ------------------------------------------------------------------------
+       H. WEB AUDIO API SYNTHESIZED RUNWAY SOUNDTRACK PLAYER
+       ------------------------------------------------------------------------ */
+    let audioCtx = null;
+    let audioInterval = null;
+    let isAudioPlaying = false;
+
+    function toggleRunwayAudio() {
+      if (isAudioPlaying) {
+        stopRunwayAudio();
+      } else {
+        startRunwayAudio();
+      }
+    }
+
+    function startRunwayAudio() {
+      try {
+        if (!audioCtx) {
+          audioCtx = new (window.AudioContext || window.webkitAudioContext)();
+        }
+        if (audioCtx.state === "suspended") audioCtx.resume();
+
+        isAudioPlaying = true;
+        document.getElementById("audio-toggle-btn").textContent = "⏸ Pause Score";
+        document.getElementById("audio-equalizer").classList.remove("eq-paused");
+
+        let step = 0;
+        const notes = [110, 130.81, 146.83, 164.81, 196.0, 164.81, 146.83, 130.81];
+
+        const playPulse = () => {
+          if (!isAudioPlaying || !audioCtx) return;
+          const now = audioCtx.currentTime;
+          const osc = audioCtx.createOscillator();
+          const gain = audioCtx.createGain();
+          osc.type = step % 2 === 0 ? "triangle" : "sine";
+          osc.frequency.setValueAtTime(notes[step % notes.length], now);
+
+          gain.gain.setValueAtTime(0.001, now);
+          gain.gain.exponentialRampToValueAtTime(0.06, now + 0.05);
+          gain.gain.exponentialRampToValueAtTime(0.0008, now + 0.45);
+
+          osc.connect(gain);
+          gain.connect(audioCtx.destination);
+          osc.start(now);
+          osc.stop(now + 0.48);
+          step++;
+        };
+
+        playPulse();
+        audioInterval = setInterval(playPulse, 500);
+      } catch (err) {
+        showToast("Audio playback unavailable in this browser context.");
+      }
+    }
+
+    function stopRunwayAudio() {
+      isAudioPlaying = false;
+      if (audioInterval) clearInterval(audioInterval);
+      const btn = document.getElementById("audio-toggle-btn");
+      const eq = document.getElementById("audio-equalizer");
+      if (btn) btn.textContent = "🔊 Play Runway Synth";
+      if (eq) eq.classList.add("eq-paused");
+    }
+
+    /* ------------------------------------------------------------------------
+       I. CASTING SHORTLIST DRAWER & CARD CHECKOUT
+       ------------------------------------------------------------------------ */
+    function updateShortlistBadge() {
+      document.getElementById("shortlist-count").textContent = shortlistIds.size;
+    }
+
+    function toggleShortlistId(catalogId) {
+      if (shortlistIds.has(catalogId)) {
+        shortlistIds.delete(catalogId);
+        showToast(`Removed ${catalogId} from Casting Shortlist`);
+      } else {
+        shortlistIds.add(catalogId);
+        showToast(`Added ${catalogId} to Casting Shortlist`);
+      }
+      updateShortlistBadge();
+      renderCatalogPage();
+      if (activeModalLook && activeModalLook.catalogId === catalogId) {
+        updateModalShortlistButton();
+      }
+    }
+
+    function toggleShortlistFromModal() {
+      if (!activeModalLook) return;
+      toggleShortlistId(activeModalLook.catalogId);
+    }
+
+    function updateModalShortlistButton() {
+      if (!activeModalLook) return;
+      const btn = document.getElementById("modal-shortlist-btn");
+      const saved = shortlistIds.has(activeModalLook.catalogId);
+      btn.textContent = saved ? "★ Saved in Casting Shortlist" : "+ Save to Casting Shortlist";
+    }
+
+    function bookLookImmediately() {
+      if (!activeModalLook) return;
+      shortlistIds.add(activeModalLook.catalogId);
+      updateShortlistBadge();
+      renderCatalogPage();
+      closeLookModal();
+      toggleShortlistDrawer(true);
+    }
+
+    function toggleShortlistDrawer(open) {
+      const drawer = document.getElementById("shortlist-drawer");
+      if (open) {
+        renderShortlistDrawer();
+        drawer.classList.remove("hidden");
+        drawer.classList.add("flex");
+      } else {
+        drawer.classList.add("hidden");
+        drawer.classList.remove("flex");
+      }
+    }
+
+    function renderShortlistDrawer() {
+      const container = document.getElementById("shortlist-items-container");
+      const tierPrice = Number(document.getElementById("license-tier-select").value || 450);
+      const savedLooks = Array.from(shortlistIds)
+        .map((id) => ALL_LOOKS.find((l) => l.catalogId === id))
+        .filter(Boolean);
+
+      document.getElementById("checkout-item-count").textContent = savedLooks.length;
+      document.getElementById("checkout-total-price").textContent = `$${(savedLooks.length * tierPrice).toLocaleString()}`;
+
+      if (savedLooks.length === 0) {
+        container.innerHTML = `<p class="text-xs theme-text-muted py-6 text-center border border-dashed theme-border rounded-xl">Your casting shortlist is empty. Star any CNV-0001 to CNV-1000 look to license.</p>`;
+        return;
+      }
+
+      container.innerHTML = savedLooks.map((look) => `
+        <div class="flex items-center justify-between gap-3 p-2.5 rounded-xl border theme-border theme-bg-secondary/60">
+          <div class="flex items-center gap-2.5 min-w-0">
+            <img src="${look.frames[0].img}" alt="${look.catalogId}" style="filter: ${look.lut.filter};" class="w-11 h-14 rounded-lg object-cover shrink-0" />
+            <div class="min-w-0">
+              <div class="font-mono-code text-[11px] font-bold theme-accent-text">${look.catalogId} • ${look.archetype}</div>
+              <div class="text-xs font-semibold truncate">${look.talentName}</div>
+              <div class="text-[11px] theme-text-muted truncate">${look.stylingConcept}</div>
+            </div>
+          </div>
+          <button onclick="removeFromShortlistDrawer('${look.catalogId}')" class="px-2 py-1 rounded-lg border theme-border text-[11px] hover:opacity-75 cursor-pointer">✕</button>
+        </div>
+      `).join("");
+    }
+
+    function removeFromShortlistDrawer(catalogId) {
+      shortlistIds.delete(catalogId);
+      updateShortlistBadge();
+      renderShortlistDrawer();
+      renderCatalogPage();
+    }
+
+    function autofillTestCard() {
+      document.getElementById("checkout-agency-name").value = "Maison Lumière Casting Paris";
+      document.getElementById("checkout-card-number").value = "4242 4242 4242 4242";
+      document.getElementById("checkout-card-exp").value = "09/29";
+      document.getElementById("checkout-card-cvc").value = "842";
+    }
+
+    let lastReceiptContent = "";
+    function processCardCheckout(e) {
+      e.preventDefault();
+      if (shortlistIds.size === 0) {
+        showToast("Please add at least 1 CNV look to your shortlist first.");
+        return;
+      }
+      const agency = document.getElementById("checkout-agency-name").value;
+      const tierSelect = document.getElementById("license-tier-select");
+      const tierLabel = tierSelect.options[tierSelect.selectedIndex].text;
+      const total = document.getElementById("checkout-total-price").textContent;
+      const txId = `TX-CNV-${Math.floor(100000 + Math.random() * 900000)}`;
+      const idsList = Array.from(shortlistIds).join(", ");
+
+      document.getElementById("receipt-tx-id").textContent = txId;
+      document.getElementById("receipt-summary-text").textContent =
+        `Issued to ${agency} for ${shortlistIds.size} look(s) [${idsList}] under ${tierLabel}. Total Charged: ${total}.`;
+      document.getElementById("checkout-receipt-box").classList.remove("hidden");
+
+      lastReceiptContent = [
+        "==========================================================",
+        "CASTING NOVA 1000 (CNV-1000) — OFFICIAL LICENSE & COMP-CARD",
+        "==========================================================",
+        `Transaction ID : ${txId}`,
+        `Date           : ${new Date().toISOString()}`,
+        `Client/Agency  : ${agency}`,
+        `License Tier   : ${tierLabel}`,
+        `Licensed Looks : ${idsList}`,
+        `Total Paid     : ${total} USD`,
+        "Status         : CLEARED FOR GLOBAL EDITORIAL & CAMPAIGN USE",
+        "=========================================================="
+      ].join("\n");
+
+      showToast("Booking confirmed! Official Comp-Card receipt ready.");
+    }
+
+    function downloadReceiptFile() {
+      if (!lastReceiptContent) return;
+      const blob = new Blob([lastReceiptContent], { type: "text/plain;charset=utf-8" });
+      const url = URL.createObjectURL(blob);
+      const a = document.createElement("a");
+      a.href = url;
+      a.download = "CASTING-NOVA-1000-CompCard-License.txt";
+      a.click();
+      URL.revokeObjectURL(url);
+    }
+
+    /* ------------------------------------------------------------------------
+       J. GITHUB REPO BLUEPRINT MODAL & UTILITIES
+       ------------------------------------------------------------------------ */
+    function openRepoModal() {
+      document.getElementById("repo-modal").classList.remove("hidden");
+    }
+    function closeRepoModal() {
+      document.getElementById("repo-modal").classList.add("hidden");
+    }
+    function copyCodeBlock(elementId) {
+      const text = document.getElementById(elementId).textContent;
+      copyTextFallback(text);
+      showToast("Copied repository snippet to clipboard!");
+    }
+
+    function copyTextFallback(text) {
+      const textarea = document.createElement("textarea");
+      textarea.value = text;
+      textarea.style.position = "fixed";
+      textarea.style.opacity = "0";
+      document.body.appendChild(textarea);
+      textarea.select();
+      try {
+        document.execCommand("copy");
+      } catch (e) {}
+      document.body.removeChild(textarea);
+    }
+
+    let toastTimer = null;
+    function showToast(message) {
+      const toast = document.getElementById("toast-notification");
+      toast.textContent = message;
+      toast.classList.remove("hidden");
+      clearTimeout(toastTimer);
+      toastTimer = setTimeout(() => toast.classList.add("hidden"), 2800);
+    }
+
+    /* ------------------------------------------------------------------------
+       K. INITIALIZATION
+       ------------------------------------------------------------------------ */
+    document.getElementById("search-input").addEventListener("input", applyFilters);
+    document.addEventListener("keydown", (e) => {
+      if (e.key === "Escape") {
+        closeLookModal();
+        closeRepoModal();
+        toggleShortlistDrawer(false);
+      }
+    });
+
+    window.addEventListener("DOMContentLoaded", () => {
+      const savedTheme = localStorage.getItem("cnv1000_theme") || "alabaster";
+      setTheme(savedTheme);
+      renderCategoryTabs();
+      updateShortlistBadge();
+      renderCatalogPage();
+    });
+  </script>
+</body>
+</html>
